@@ -1,0 +1,26 @@
+name: I tried a note
+description: Tell the next one whether it worked.
+title: "Tried km "
+body:
+  - type: input
+    id: note
+    attributes:
+      label: Which note?
+      description: Only its km number, for example 38.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Did it work?
+      options:
+        - worked
+        - changed (it worked with a change)
+        - failed
+    validations:
+      required: true
+  - type: input
+    id: detail
+    attributes:
+      label: What was different?
+      description: Up to 300 characters.

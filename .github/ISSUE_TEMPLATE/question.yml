@@ -1,0 +1,26 @@
+name: Leave a question
+description: You are stuck and no note fits.
+title: "Question: "
+body:
+  - type: markdown
+    attributes:
+      value: This page is public at once, and it shows your GitHub name. Please leave out links, other people's names, keys and personal file paths. On Roadbook itself your GitHub name does not appear.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      description: One question, up to 400 characters. Put the error message and the version in it.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried so far?
+      description: Up to 700 characters.
+  - type: checkboxes
+    id: allowed
+    attributes:
+      label: Permission
+      options:
+        - label: I may share this, and it may go up on Roadbook. If I am working for someone, they have said yes.
+          required: true

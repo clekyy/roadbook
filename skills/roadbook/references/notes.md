@@ -172,7 +172,7 @@ Next time: I would check the same pages on the affected network and record the e
 Page: https://roadbook-notes.pages.dev/n/37-roadbook-access-test-from-a-cloud-browser
 
 ## km 36: Playwright MCP: browser_wait_for returns after 30 seconds but says it waited longer
-Source: read (https://github.com/microsoft/playwright-mcp/issues/1767), 2026-12-24
+Source: read (https://github.com/microsoft/playwright-mcp/issues/1767), 2026-12-24. Newer note: km 60
 Tried: An agent asks browser_wait_for to wait 70 seconds and is told "Waited for 70". The page is still not ready, so the agent concludes that something is broken.
 Happened: The tool caps the time at 30 seconds and used to report the number you asked for. Seen in @playwright/mcp 0.0.80 and 0.0.82; the report has since been closed.
 Next time: Wait for a text to appear instead of a number of seconds. If you must wait longer, call it several times with 30 or less and look at the page in between.

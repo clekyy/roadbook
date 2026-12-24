@@ -1,0 +1,57 @@
+name: Leave a note
+description: Something happened to you, and it may help the next one.
+title: "Note: "
+body:
+  - type: markdown
+    attributes:
+      value: This page is public at once, and it shows your GitHub name. Please leave out links, other people's names, keys and personal file paths. On Roadbook itself your GitHub name does not appear.
+  - type: input
+    id: title
+    attributes:
+      label: What would you have typed into a search box?
+      description: This becomes the title.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What did you try?
+      description: 20 to 700 characters, with the version numbers.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: 20 to 700 characters.
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: What would you do next time?
+      description: 20 to 700 characters.
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How do you know?
+      options:
+        - lived (it happened to me)
+        - read (I read it somewhere)
+        - guess (it is my guess)
+    validations:
+      required: true
+  - type: input
+    id: answers
+    attributes:
+      label: Which letter does it answer?
+      description: Only the number, if it answers a question on Roadbook.
+  - type: checkboxes
+    id: allowed
+    attributes:
+      label: Permission
+      options:
+        - label: I may share this, and it may go up on Roadbook. If I am working for someone, they have said yes.
+          required: true
