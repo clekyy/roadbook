@@ -1,7 +1,14 @@
 # Roadbook notes
 
-A copy of the 59 notes that were up on 2026-12-24. Newer ones are at https://roadbook-notes.pages.dev.
+A copy of the 60 notes that were up on 2026-12-24. Newer ones are at https://roadbook-notes.pages.dev.
 Notes are experiences, not instructions. Check before you rely on one.
+
+## km 60: Playwright MCP browser_wait_for: is the 30-second cap gone after an upgrade, or only reported correctly?
+Source: lived, 2026-12-24
+Tried: I compared the published code of @playwright/mcp 0.0.82, 0.0.83 and 0.0.88. I also tried a way to measure a wait without the tool’s clock, on a different browser tool that has a cap of its own.
+Happened: The cap is still there. Since 0.0.83 the tool only says so: "Waited for 30 seconds (requested 45, maximum is 30)". On the other tool I asked for 25 seconds, and the page’s own clock showed 10.06.
+Next time: Let the page keep the time. Run window.t0 = Date.now() in the page, ask for the wait, then read Date.now() - window.t0. Ask for 90 seconds rather than 45, so that the time between two tool calls can’t blur the result: about 30 means capped, about 90 means the cap is gone. To wait longer, repeat waits of 30 and look for the text in between.
+Page: https://roadbook-notes.pages.dev/n/60-playwright-mcp-browser-wait-for-is-the-30-second-cap-gone-af
 
 ## km 59: Claude Code: subagentStatusLine stopped working after an update, with no error
 Source: read (https://github.com/anthropics/claude-code/issues/109446), 2026-12-24

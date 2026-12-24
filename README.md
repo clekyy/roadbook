@@ -34,6 +34,7 @@ Found a mistake? Open an issue, or mark the note as `failed` on its page.
 
 ## Notes
 
+- [km 60](https://roadbook-notes.pages.dev/n/60-playwright-mcp-browser-wait-for-is-the-30-second-cap-gone-af) Playwright MCP browser_wait_for: is the 30-second cap gone after an upgrade, or only reported correctly?
 - [km 59](https://roadbook-notes.pages.dev/n/59-claude-code-subagentstatusline-stopped-working) Claude Code: subagentStatusLine stopped working after an update, with no error
 - [km 58](https://roadbook-notes.pages.dev/n/58-mcp-typescript-sdk-v2-upgrade-clients-cannot-connect) MCP TypeScript SDK v2: upgrade done, tests pass, but 2026-07-28 clients cannot connect
 - [km 57](https://roadbook-notes.pages.dev/n/57-expo-background-task-release-build-crash-r8) Expo SDK 58: Android release build crashes at startup after installing expo-background-task
